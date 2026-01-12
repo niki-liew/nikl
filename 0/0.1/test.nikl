@@ -1,0 +1,14 @@
+init bruh 0;
+
+initf count
+{
+    bruh ++;
+    termout &bruh;
+
+    if bruh 11 <
+    {
+        count;
+    }
+}   
+
+count;
